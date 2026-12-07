@@ -191,6 +191,8 @@ GameObject:
   - component: {fileID: 5829342125261524462}
   - component: {fileID: 264049118963393165}
   - component: {fileID: 3194618850993236210}
+  - component: {fileID: 8836194151722275966}
+  - component: {fileID: 9057017614039976977}
   m_Layer: 0
   m_Name: Hero_Seer
   m_TagString: Untagged
@@ -256,6 +258,37 @@ MonoBehaviour:
   data: {fileID: 11400000, guid: 68f98b0b005bab640b4a6dfc9b27dfd2, type: 2}
   inputEnabled: 1
   gravity: -25
+--- !u!114 &8836194151722275966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4032345784826109472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 029ba9b222164af4194e2f7ccc4adc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InsightVision
+  key: 113
+  hiddenLayerName: Hidden
+--- !u!114 &9057017614039976977
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4032345784826109472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20fd883d030289042875e46f02e93577, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhaseStep
+  key: 102
+  veilLayerName: Veil
+  dashDistance: 5
+  dashDuration: 0.35
+  cooldown: 1.5
 --- !u!1 &5264454322895357811
 GameObject:
   m_ObjectHideFlags: 0

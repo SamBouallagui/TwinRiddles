@@ -191,6 +191,7 @@ GameObject:
   - component: {fileID: 5829342125261524462}
   - component: {fileID: 264049118963393165}
   - component: {fileID: 3194618850993236210}
+  - component: {fileID: 2017049766606987230}
   m_Layer: 0
   m_Name: Hero_Titan
   m_TagString: Untagged
@@ -256,6 +257,18 @@ MonoBehaviour:
   data: {fileID: 11400000, guid: 6249c5df730caf84184b1343826345c7, type: 2}
   inputEnabled: 1
   gravity: -25
+--- !u!114 &2017049766606987230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4032345784826109472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13199a473dd63e44a8e6f4030ec3726f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HeavyActor
 --- !u!1 &5264454322895357811
 GameObject:
   m_ObjectHideFlags: 0
