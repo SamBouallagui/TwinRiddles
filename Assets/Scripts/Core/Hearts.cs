@@ -53,9 +53,7 @@ public class Hearts : MonoBehaviour
         if (Current <= 0)
         {
             IsGameOver = true;
-            Time.timeScale = 0f;
-            Cursor.lockState = CursorLockMode.None;
-            Cursor.visible = true;
+            if (LevelManager.Instance != null) LevelManager.Instance.ShowGameOver();
         }
     }
 
@@ -76,11 +74,6 @@ public class Hearts : MonoBehaviour
         }
         GUI.color = Color.white;
 
-        if (IsGameOver)
-        {
-            GUIStyle style = new GUIStyle(GUI.skin.label) { fontSize = 40, alignment = TextAnchor.MiddleCenter };
-            style.normal.textColor = Color.white;
-            GUI.Label(new Rect(0, Screen.height / 2 - 40, Screen.width, 80), "GAME OVER - press R to retry", style);
-        }
+ 
     }
 }

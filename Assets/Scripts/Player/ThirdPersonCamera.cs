@@ -26,7 +26,7 @@ public class ThirdPersonCamera : MonoBehaviour
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.Escape)) LockCursor(false);
-        if (Input.GetMouseButtonDown(0) && Cursor.lockState != CursorLockMode.Locked) LockCursor(true);
+        if (Time.timeScale > 0f && Input.GetMouseButtonDown(0) && Cursor.lockState != CursorLockMode.Locked) LockCursor(true);
     }
 
     void LateUpdate()
