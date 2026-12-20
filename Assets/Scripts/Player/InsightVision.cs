@@ -10,6 +10,7 @@ public class InsightVision : MonoBehaviour
     ThirdPersonController controller;
     Camera cam;
     int hiddenMask;
+    public static bool Active;
 
     void Awake()
     {
@@ -27,6 +28,7 @@ public class InsightVision : MonoBehaviour
     {
         bool isActiveHero = controller == null || controller.inputEnabled;
         bool holding = isActiveHero && Input.GetKey(key);
+        Active = holding;
 
         if (holding) cam.cullingMask |= hiddenMask;
         else cam.cullingMask &= ~hiddenMask;
