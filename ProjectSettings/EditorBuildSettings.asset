@@ -14,5 +14,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level1_VeiledHall.unity
     guid: c1a0bc8bb83c2a24b82267ebe75f7233
+  - enabled: 1
+    path: Assets/Scenes/Level2_ForgeOfMight.unity
+    guid: 56795287480f3f14494988a247b96015
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

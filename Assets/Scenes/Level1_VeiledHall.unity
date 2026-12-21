@@ -2993,7 +2993,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
   winPanel: {fileID: 1626505791}
   gameOverPanel: {fileID: 1950173905}
-  nextSceneName: 
+  nextSceneName: Level2_ForgeOfMight
 --- !u!1 &1009518939
 GameObject:
   m_ObjectHideFlags: 0
