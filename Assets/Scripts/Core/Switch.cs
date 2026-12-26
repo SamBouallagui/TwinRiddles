@@ -11,18 +11,26 @@ public class Switch : MonoBehaviour
     [Header("Sigil only")]
     public float chargeNeeded = 1f;
     public float litDuration = 10f;
+    [Header("Lever only")]
+    public float autoOffSeconds = 0f;
 
     public bool IsOn { get; private set; }
 
     int occupants;
     float charge;
     float litTimer;
+    float leverTimer;
     bool aimed;
 
     void Start() { Refresh(); }
 
     void Update()
     {
+        if (mode == Mode.Lever && IsOn && autoOffSeconds > 0f)
+        {
+            leverTimer -= Time.deltaTime;
+            if (leverTimer <= 0f) { IsOn = false; Refresh(); }
+        }
         if (mode != Mode.Sigil) return;
 
         if (IsOn)
@@ -52,11 +60,16 @@ public class Switch : MonoBehaviour
             Refresh();
         }
     }
-
+    public void SetOn(bool value)
+    {
+        IsOn = value;
+        Refresh();
+    }
     public void Toggle()
     {
         if (mode != Mode.Lever) return;
         IsOn = !IsOn;
+        leverTimer = autoOffSeconds;
         Refresh();
     }
 

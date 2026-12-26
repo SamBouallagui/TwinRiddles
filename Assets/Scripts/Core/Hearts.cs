@@ -67,12 +67,7 @@ public class Hearts : MonoBehaviour
 
     void OnGUI()
     {
-        for (int i = 0; i < maxHearts; i++)
-        {
-            GUI.color = i < Current ? new Color(0.9f, 0.15f, 0.2f) : new Color(0.25f, 0.25f, 0.25f);
-            GUI.DrawTexture(new Rect(20 + i * 44, 20, 36, 36), Texture2D.whiteTexture);
-        }
-        GUI.color = Color.white;
+        for (int i = 0; i < maxHearts; i++) HudStyle.Heart(i, i < Current);
 
  
     }

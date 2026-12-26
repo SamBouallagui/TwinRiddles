@@ -27,6 +27,6 @@ public class Interactor : MonoBehaviour
     void OnGUI()
     {
         if (current != null)
-            GUI.Label(new Rect(Screen.width / 2 - 100, Screen.height / 2 + 40, 250, 30), "[E] " + current.Prompt);
+            HudStyle.Message(Screen.height * 0.62f, "[E]  " + current.Prompt);
     }
 }

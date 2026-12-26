@@ -23,6 +23,8 @@ public class Smash : MonoBehaviour
         {
             CrackedWall wall = c.GetComponentInParent<CrackedWall>();
             if (wall != null) wall.Smash();
+            Guardian g = c.GetComponentInParent<Guardian>();
+            if (g != null) g.Stun(5f);  
         }
     }
 }

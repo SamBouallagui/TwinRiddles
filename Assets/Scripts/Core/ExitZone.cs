@@ -35,12 +35,11 @@ public class ExitZone : MonoBehaviour
 
     void OnGUI()
     {
-        GUIStyle style = new GUIStyle(GUI.skin.label) { fontSize = 28, alignment = TextAnchor.MiddleCenter };
-        style.normal.textColor = Color.white;
+        if (Time.timeScale == 0f) return;
 
         if (done)
-            GUI.Label(new Rect(0, 60, Screen.width, 50), "LEVEL COMPLETE", style);
+            HudStyle.Message(Screen.height * 0.1f, "LEVEL COMPLETE");
         else if (inside.Count > 0)
-            GUI.Label(new Rect(0, 60, Screen.width, 50), "Heroes at the exit: " + inside.Count + "/" + total, style);
+            HudStyle.Message(Screen.height * 0.1f, "Heroes at the exit: " + inside.Count + "/" + total);
     }
 }
