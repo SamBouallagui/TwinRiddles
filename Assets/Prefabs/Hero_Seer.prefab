@@ -175,10 +175,32 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2b13afcf685cc7446be7202b0ee6c734, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8447777140888865183}
   m_SourcePrefab: {fileID: 100100000, guid: 2b13afcf685cc7446be7202b0ee6c734, type: 3}
 --- !u!4 &2597790299381143907 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2b13afcf685cc7446be7202b0ee6c734, type: 3}
   m_PrefabInstance: {fileID: 2560171035331460744}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &3406661062444041177 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2b13afcf685cc7446be7202b0ee6c734, type: 3}
+  m_PrefabInstance: {fileID: 2560171035331460744}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8447777140888865183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3406661062444041177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bca30ce4833118b41a7718fb6b4ab6c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WalkWobble
+  speed: 10
+  angle: 5
